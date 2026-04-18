@@ -1,0 +1,306 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  width: 100%;
+  height: 100vh;
+  background-color: black;
+}
+header {
+  width: 100%;
+  border-bottom: solid 3px #c1121f;
+}
+#img {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  overflow: hidden;
+}
+.main {
+  display: flex;
+  width: fit-content;
+  flex-direction: column;
+  align-items: start;
+  gap: 5px;
+  margin-left: 10px;
+  animation-name: mainlogo;
+  animation-duration: 3.5s;
+}
+.enter {
+  width: fit-content;
+  margin-right: 20px;
+  overflow: hidden;
+}
+#entimg {
+  width: 650px;
+  animation-name: enter;
+  animation-duration: 2s;
+  transition: 0.5s;
+}
+@keyframes enter {
+  0% {
+    margin-right: -500px;
+  }
+}
+#mainlogo {
+  width: 500px;
+}
+@keyframes mainlogo {
+  0% {
+    opacity: 10%;
+  }
+}
+header nav div img {
+  width: 100%;
+}
+header nav ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+  font-size: 25px;
+  width: fit-content;
+  padding: 5px;
+  margin: auto;
+  margin-top: 20px;
+}
+header nav ul li:hover {
+  transition: all 0.3s ease;
+}
+header nav ul li {
+  padding: 0 2px;
+  width: fit-content;
+  height: fit-content;
+  padding-bottom: 7px;
+}
+header nav ul li a div {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 10px;
+  border-radius: 10px;
+}
+header nav ul li a div:hover {
+  box-shadow: red 0px 0px 30px;
+}
+header nav ul li a div img {
+  width: 40px;
+}
+header nav ul li a {
+  text-decoration: none;
+  color: #c1121f;
+}
+.icons {
+  display: flex;
+  align-items: center;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  -webkit-user-drag: none;
+  touch-action: pan-y;
+  user-select: none;
+  gap: 100px;
+  margin-top: 50px;
+  white-space: nowrap;
+  cursor: pointer;
+  padding: 20px 25px;
+  border-bottom: red solid 1px;
+  box-shadow: red 0px 0px 10px;
+  transition: 0.5s;
+}
+.icons::-webkit-scrollbar {
+  display: none;
+}
+.icons img {
+  width: 80px;
+  pointer-events: none;
+  -webkit-user-drag: none;
+}
+.icons a {
+  -webkit-user-drag: none;
+}
+.tagroba {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 100px;
+  color: red;
+}
+#ma {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 50px;
+  align-items: center;
+  justify-content: space-around;
+  margin: 50px 0;
+  padding: 20px 15px;
+  transition: 0.5s;
+}
+#ma table {
+  width: 250px;
+  text-align: center;
+  color: white;
+  border: solid 1px rgba(255, 0, 0, 0.582);
+  height: 350px;
+  padding: 50px 20px;
+  border-collapse: collapse;
+}
+#ma table:hover {
+  box-shadow: red 0px 0px 30px;
+  transition: all 0.3s ease;
+}
+.table-title {
+  font-size: 20px;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+  border: rgba(255, 0, 0, 0.616) solid 1px;
+  padding: 10px 5px;
+  height: 1px;
+}
+#ma table img {
+  width: 90%;
+}
+#enter {
+  width: 100%;
+  margin: 20px 0;
+  margin-top: 200px;
+  overflow: hidden;
+}
+#enter img {
+  width: 1000px;
+  margin-top: 70px;
+  margin-left: 50%;
+  transform: translateX(-50%);
+  animation-duration: 2s;
+  animation-name: enter;
+}
+@keyframes enter {
+  0% {
+    margin-left: 2500px;
+  }
+}
+.typing-container {
+  font-size: 30px; /* كبّر أو صغر الحجم براحتك */
+  color: #ff0000; /* اللون الأحمر اللي شغال بيه في الموقع */
+  font-weight: bold;
+  direction: rtl; /* عشان الكلام عربي يبدأ من اليمين */
+  min-height: 50px;
+}
+
+.cursor {
+  color: white;
+  animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+.made {
+  font-size: 20px;
+  color: white;
+  font-weight: bold;
+  direction: rtl;
+  margin-top: 10px;
+  width: fit-content;
+  margin: auto;
+  padding: 20px;
+  border-radius: 20px;
+}
+.made:hover{
+  font-size: 22px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+.made a {
+  color: aliceblue;
+}
+@media screen and (max-width: 1500px) {
+  #entimg {
+    width: 500px;
+  }
+  #mainlogo {
+    width: 400px;
+  }
+}
+@media screen and (max-width: 1200px) {
+  #entimg {
+    width: 400px;
+  }
+  #mainlogo {
+    width: 300px;
+  }
+}
+@media screen and (max-width: 950px) {
+  #entimg {
+    width: 350px;
+  }
+  #mainlogo {
+    width: 300px;
+  }
+  .typing-container {
+    font-size: 25px;
+  }
+}
+@media screen and (max-width: 750px) {
+  #entimg {
+    width: 250px;
+  }
+  #mainlogo {
+    width: 240px;
+  }
+  .typing-container {
+    font-size: 19px;
+  }
+  header nav ul {
+    font-size: 30px;
+  }
+  header nav ul li a div img {
+    width: 30px;
+  }
+}
+@media screen and (max-width: 600px) {
+  #img {
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+  }
+  #entimg {
+    width: 300px;
+  }
+  #mainlogo {
+    width: 250px;
+  }
+  header nav ul li a div img {
+    width: 25px;
+  }
+  header nav ul {
+    gap: 0;
+  }
+}
+@media screen and (max-width: 450px) {
+  #entimg {
+    width: 250px;
+  }
+  #mainlogo {
+    width: 250px;
+  }
+  .typing-container {
+    font-size: 15px;
+  }
+  header nav ul {
+    font-size: 25px;
+  }
+}
+@media screen and (max-width: 400px) {
+  header nav ul {
+    font-size: 20px;
+  }
+}
+.coming {
+  color: white;
+  animation: blink 0.7s infinite;
+  font-size: 200px;
+}
